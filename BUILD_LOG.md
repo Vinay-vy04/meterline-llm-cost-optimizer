@@ -38,4 +38,5 @@ Built with AI assistance (Muse / "Poochi") at Vinay's direction, in one evening 
 - Inline JS syntax-checked with `node --check`.
 - Live URL + public repo + 14 root docs verified after deploy (URLs in README.md).
 
-- UI anti-slop iteration after owner review, night of 27 Dec 2026: dark SaaS cards/pills replaced with an audit-ledger design (paper/ink/meter-orange, ruled rows, receipt verdict panel, mono numerals). Calculator logic unchanged; tests re-run.
+- UI anti-slop iteration after Vinay's review, night of 27 Dec 2026: Vinay tested the live build, rejected the generic dark SaaS cards/pills look, and directed an audit-ledger design (paper/ink/meter-orange, ruled rows, receipt verdict panel, mono numerals). Calculator logic unchanged; tests re-run. Vinay verified the redesigned version himself before approving submission, and directed honest prompt disclosure (PROMPTS.md).
+- CI added 27 Dec 2026 night: GitHub Actions workflow (`.github/workflows/test.yml`) runs the calculator tests + syntax check on push/PR to main.

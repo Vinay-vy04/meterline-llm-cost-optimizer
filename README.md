@@ -2,7 +2,12 @@
 
 **Live site:** https://meterline-llm-cost-optimizer-vinay-vy04s-projects.vercel.app
 **Repo:** https://github.com/Vinay-vy04/meterline-llm-cost-optimizer
-**Author:** Vinay S — Credex Web Development Intern assignment, Round 1 (Dec 2026)
+**Built by Vinay S** — Credex Web Development Intern assignment, Round 1 (Dec 2026)
+
+## My calls on this build
+- **Full version, not a stub:** when scoping, I said "full version" — calculator, dashboard, report export, landing and all 14 docs, not a minimum demo.
+- **Anti-slop UI:** after testing the first live version I rejected the generic SaaS look and called for an audit-ledger design (paper, ink, ruled rows, receipt-style verdict) that matches what the product actually is.
+- **Verify before submit:** I checked the live site and functionality myself before approving submission, and kept the prompt/build disclosure honest (see PROMPTS.md and BUILD_LOG.md — AI assistance is disclosed there, as the brief requires).
 **Honest framing:** Meterline is a *fictional* startup created for this take-home assignment. The calculator, pricing sources, tests and build log are real and inspectable. No real customers, revenue or traction are claimed anywhere in this repo.
 
 ## What it does
