@@ -13,3 +13,5 @@
 - Sequential levers over independent percentages: prevents the classic "savings > 100%" audit lie.
 - Spend mode added because most teams know their invoice, not their token split.
 - Dark, dense, dashboard-like UI: the buyer is an engineering lead, not a consumer.
+
+- 27 Dec 2026 (night): anti-slop UI pass after owner review — ledger/receipt aesthetic, same functionality and calculator.js API.

@@ -37,3 +37,5 @@ Built with AI assistance (Muse / "Poochi") at Vinay's direction, in one evening 
 - `node tests/calculator.test.js` → 11 tests passed (routing, caching/batch composition, clamping, zero-usage, unknown model, formatting).
 - Inline JS syntax-checked with `node --check`.
 - Live URL + public repo + 14 root docs verified after deploy (URLs in README.md).
+
+- UI anti-slop iteration after owner review, night of 27 Dec 2026: dark SaaS cards/pills replaced with an audit-ledger design (paper/ink/meter-orange, ruled rows, receipt verdict panel, mono numerals). Calculator logic unchanged; tests re-run.
